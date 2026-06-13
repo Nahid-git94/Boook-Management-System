@@ -11,7 +11,7 @@ while True:
         break
 
     if(choice == 1):
-        print (f"{'*'*60}")
+        print(f"{'*'*60}")
         print(f"{'-'*15} Create a Book {'-'*15}")
         print(f"{'*'*60}")
 
@@ -36,8 +36,8 @@ while True:
             break
 
     if(choice == 2):
-        print (f"{'*'*60}")
-        print(f"{'-'*15} Create a Book {'-'*15}")
+        print(f"{'*'*60}")
+        print(f"{'-'*15} List of Books {'-'*15}")
         print(f"{'*'*60}")
 
         print(f"{'Book Name':<20} {'Author Name':<20} {'Book Price':<20} {'Book Qty':<20}")
@@ -52,7 +52,7 @@ while True:
 
     if (choice_add == 3):
         found = False
-        print (f"{'*'*60}")
+        print(f"{'*'*60}")
         print(f"{'-'*15} Sell a Book {'-'*15}")
         print(f"{'*'*60}")
 
@@ -79,7 +79,7 @@ while True:
                 break
     if (choice_add == 4):
         found = False
-        print (f"{'*'*60}")
+        print(f"{'*'*60}")
         print(f"{'-'*15} Update a Book {'-'*15}")
         print(f"{'*'*60}")
 
